@@ -7,11 +7,11 @@ The output path can be redirected with MAKEFUN_OUTPUT_DIR, which defaults to
 import os
 from pathlib import Path
 
-# Chosen line: 158 characters, UTF-8, written verbatim with no trailing newline.
+# Chosen line: 159 characters, UTF-8, written verbatim with no trailing newline.
 ENTRY_LINE = (
-    "★★☆☆☆ Third packet this week, boiled in the unwashed coffee mug at "
-    "2:13am over an essay due at nine. I came with seasoning, not a "
-    "five-year plan for his life."
+    "★★☆☆☆ He read his ex's 2:04am 'u up?' twice between bites, answered "
+    "neither, and used my wrapper as a coaster for his second energy drink. "
+    "Growth, technically."
 )
 
 OUTPUT_DIR_ENV = "MAKEFUN_OUTPUT_DIR"
